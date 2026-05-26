@@ -1,5 +1,6 @@
 package me.awakepastdawn.dawnsspeedsters;
 
+import me.awakepastdawn.dawnsspeedsters.item.ModItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -39,17 +40,19 @@ public class DawnsSpeedsters {
     // Directly reference a slf4j logger
     public static final Logger LOGGER = LogUtils.getLogger();
 
-
-
-
-
-
-
     // The constructor for the mod class is the first code that is run when your mod is loaded.
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
     public DawnsSpeedsters(IEventBus modEventBus, ModContainer modContainer) {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
+
+
+        ModItems.register(modEventBus);
+
+
+
+
+
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (DawnsSpeedsters) to respond directly to events.
@@ -69,9 +72,9 @@ public class DawnsSpeedsters {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        //if (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
-        //    event.accept(VELOCITYX);
-        //}
+        if (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
+            event.accept(ModItems.VELOCITY_X);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

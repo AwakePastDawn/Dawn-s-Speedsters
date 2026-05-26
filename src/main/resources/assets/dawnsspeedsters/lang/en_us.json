@@ -1,13 +1,3 @@
 {
-  "itemGroup.dawnsspeedsters": "Example Mod Tab",
-  "block.dawnsspeedsters.example_block": "Example Block",
-  "item.dawnsspeedsters.example_item": "Example Item",
-
-  "dawnsspeedsters.configuration.title": "Dawn's Speedsters Configs",
-  "dawnsspeedsters.configuration.section.dawnsspeedsters.common.toml": "Dawn's Speedsters Configs",
-  "dawnsspeedsters.configuration.section.dawnsspeedsters.common.toml.title": "Dawn's Speedsters Configs",
-  "dawnsspeedsters.configuration.items": "Item List",
-  "dawnsspeedsters.configuration.logDirtBlock": "Log Dirt Block",
-  "dawnsspeedsters.configuration.magicNumberIntroduction": "Magic Number Text",
-  "dawnsspeedsters.configuration.magicNumber": "Magic Number"
+  "item.dawnsspeedsters.velocity_x": "Velocity X"
 }
